@@ -1,0 +1,13 @@
+# 敏感文件
+.env
+
+# Python
+__pycache__/
+*.pyc
+
+# 聊天记录（包含个人对话）
+chat_history.json
+
+# IDE
+.vscode/
+.idea/
